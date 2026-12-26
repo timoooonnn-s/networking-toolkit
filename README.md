@@ -1,3 +1,16 @@
+> [!NOTE]
+> **Superseded by [network-helper-toolz](https://github.com/timoooonnn-s/network-helper-toolz).**
+>
+> This repository is archived and read-only. It was written before its author
+> knew the infrastructure it would run against, and most of what is here was
+> never used in practice. The one tool that was - batch DNS resolution - is
+> rebuilt in the successor with the flexibility it was missing: input from a
+> file, a pipe, the command line, a CIDR sweep or the device inventory.
+>
+> The successor is built on
+> [fabric-engine-parser](https://github.com/timoooonnn-s/fabric-engine-parser)
+> and is scoped to an Extreme Fabric Engine estate.
+
 # Networking Toolkit ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Version](https://img.shields.io/badge/version-2.3.0-green) ![Tests](https://img.shields.io/badge/tests-109%20offline-brightgreen)
 
 **Modular CLI utility for system & network engineers.**
